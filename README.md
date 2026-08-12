@@ -52,14 +52,6 @@ I build production AI systems that actually ship — autonomous pipelines, agent
 
 ---
 
-## 📊 GitHub Stats
-
-![Michael's GitHub Stats](https://github-readme-stats.vercel.app/api?username=mecdesigns&show_icons=true&theme=dark&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mecdesigns&layout=compact&theme=dark&hide_border=true)
-
----
-
 ## 📫 Let's Connect
 
 - 🌐 [mec-designs.com](https://mec-designs.com)
