@@ -20,12 +20,12 @@ I build production AI systems that actually ship — autonomous pipelines, agent
 
 | Project | Stack | Scale |
 |---|---|---|
-| [aiminds.io](https://aiminds.io) | Next.js 16, Payload CMS, Tailwind v4 | Custom component library |
-| [discgolf.buzz](https://discgolf.buzz) | Next.js 15, Payload CMS, MongoDB, Ollama | 18,500+ videos, 1,200+ podcasts |
-| [sailmonitor.online](https://sailmonitor.online) | Next.js 15, Payload CMS, MongoDB | 8,400+ videos, 15 channels |
-| [mec-designs.com](https://mec-designs.com) | Next.js 16, Payload CMS, Tailwind v4 | Custom component library |
+| [aiminds.io](https://aiminds.io) | Next.js 16, React, Payload CMS, Tailwind v4 | Custom component library |
+| [discgolf.buzz](https://discgolf.buzz) | Next.js 15, React, Payload CMS, MongoDB, Ollama | 18,500+ videos, 1,200+ podcasts |
+| [sailmonitor.online](https://sailmonitor.online) | Next.js 15, React, Payload CMS, MongoDB | 8,400+ videos, 15 channels |
+| [mec-designs.com](https://mec-designs.com) | Next.js 16, Payload CMS, React, Tailwind v4 | Custom component library |
 | [chat.discgolf.buzz](https://chat.discgolf.buzz) | Discourse, Docker, SendGrid | Self-provisioned community forum |
-| [pixenderz.com](https://pixelbenderz.com) | Next.js 16, Payload CMS, Tailwind v4 | Custom component library |
+| [pixenderz.com](https://pixelbenderz.com) | Next.js 16, Payload CMS, React, Tailwind v4 | Custom component library |
 
 ---
 
