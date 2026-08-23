@@ -19,7 +19,7 @@ I build production AI systems that actually ship — autonomous pipelines, agent
 ## 🚀 Live Production Systems
 
 | Project | Stack | Scale |
-|---|---|---|---|---|
+|---|---|---|
 | [aiminds.io](https://aiminds.io) | Next.js 16, Payload CMS, Tailwind v4 | Custom component library |
 | [discgolf.buzz](https://discgolf.buzz) | Next.js 15, Payload CMS, MongoDB, Ollama | 18,500+ videos, 1,200+ podcasts |
 | [sailmonitor.online](https://sailmonitor.online) | Next.js 15, Payload CMS, MongoDB | 8,400+ videos, 15 channels |
